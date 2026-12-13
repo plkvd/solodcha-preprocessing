@@ -1,1 +1,0 @@
-# solodcha-preprocessing
